@@ -1,0 +1,8 @@
+# Education
+
+## Bachelor's Engineer of Computer Science — WSIZ "Copernicus" Wrocław (2018 - 2022)
+Graduated with honors in Computer Science, specializing in computer systems, software development across multiple technologies, and operating systems. Before I went to Computer Science, I just wanted to became a programmer. At the university, I wrote my first lines of code - it was C++. Firstly, I was thinking that unfortunately this is not a field for me, I waas not understanding anything, how this works, etc. Later studies was mostly focused on computing - algorithms, chips, operation systems - Linux, Windows, mathematics. My engineering thesis was about Programming a Web Development Application and in fact it was based on created web application.
+
+## CodersCamp — CodersCrew (10.2019 - 01.2020)
+Intensive program covering modern web development stack including HTML, CSS, JavaScript, TypeScript, React, Node.js, SQL and NoSQL databases.
+Here, in coderscamp I liked programming. I think it was because of the structure of the course and about learning materials, instead of academic it was more easy and understandable for a rookie. I really enjoyed my first lines of codes which were working, first projects and basically it opens my mind that I can create almost anything. I was fully involved in the course despite fact that I was working full time and studying part time in the same time! The course was split into sections, every section was touching different branch like HTML/CSS, JavaScript, React, Node, Databases. After every section there was an exam and a project to create. Exams had to be passed to go to the next section and projects were evaluated and at the end points I received allowed me to get a honorable certificate.
