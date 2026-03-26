@@ -6,6 +6,7 @@ import cors from "cors";
 import path from "path";
 import chatRouter from "./routes/chat";
 import portfolioRouter from "./routes/portfolio";
+import contactRouter from "./routes/contact";
 import { errorHandler } from "./middleware/errorHandler";
 
 const app = express();
@@ -31,6 +32,7 @@ app.use("/audio", express.static(path.join(__dirname, "../audio")));
 // Routes
 app.use("/api/chat", chatRouter);
 app.use("/api/portfolio", portfolioRouter);
+app.use("/api/contact", contactRouter);
 
 // Health check
 app.get("/api/health", (_req, res) => {
