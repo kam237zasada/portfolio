@@ -28,6 +28,7 @@ interface FunFact {
 interface GalleryItem {
   label: string;
   color: string;
+  image: string;
 }
 
 interface PersonalData {
@@ -145,11 +146,8 @@ export default function Personal() {
               aspectRatio: '1',
               background: item.color,
               borderRadius: '16px',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: '0.75rem',
+              overflow: 'hidden',
+              position: 'relative',
               border: '1px solid rgba(148, 163, 184, 0.08)',
               cursor: 'pointer',
               transition: 'border-color 0.3s',
@@ -161,16 +159,62 @@ export default function Personal() {
               (e.currentTarget as HTMLElement).style.borderColor = 'rgba(148, 163, 184, 0.08)';
             }}
           >
-            <Image size={32} color="var(--text-secondary)" style={{ opacity: 0.5 }} />
-            <span
-              style={{
-                color: 'var(--text-secondary)',
-                fontSize: '0.85rem',
-                fontWeight: 500,
-              }}
-            >
-              {item.label}
-            </span>
+            {item.image ? (
+              <>
+                <img
+                  src={item.image}
+                  alt={item.label}
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                  }}
+                />
+                <div
+                  style={{
+                    position: 'absolute',
+                    bottom: 0,
+                    left: 0,
+                    right: 0,
+                    padding: '0.75rem',
+                    background: 'linear-gradient(transparent, rgba(0, 0, 0, 0.7))',
+                  }}
+                >
+                  <span
+                    style={{
+                      color: '#fff',
+                      fontSize: '0.85rem',
+                      fontWeight: 500,
+                    }}
+                  >
+                    {item.label}
+                  </span>
+                </div>
+              </>
+            ) : (
+              <div
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '0.75rem',
+                }}
+              >
+                <Image size={32} color="var(--text-secondary)" style={{ opacity: 0.5 }} />
+                <span
+                  style={{
+                    color: 'var(--text-secondary)',
+                    fontSize: '0.85rem',
+                    fontWeight: 500,
+                  }}
+                >
+                  {item.label}
+                </span>
+              </div>
+            )}
           </motion.div>
         ))}
       </div>

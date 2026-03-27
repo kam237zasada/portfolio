@@ -205,12 +205,10 @@ export const portfolioData = {
       },
     ],
     gallery: [
-      { label: "Mountain Sunrise", color: "rgba(59, 130, 246, 0.15)" },
-      { label: "City Streets", color: "rgba(99, 102, 241, 0.15)" },
-      { label: "Concert Night", color: "rgba(139, 92, 246, 0.15)" },
-      { label: "Trail Adventure", color: "rgba(59, 130, 246, 0.12)" },
-      { label: "Code & Coffee", color: "rgba(99, 102, 241, 0.12)" },
-      { label: "Sunset View", color: "rgba(139, 92, 246, 0.12)" },
+      { label: "Running", color: "rgba(59, 130, 246, 0.15)", image: "/images/running.png" },
+      { label: "Night Wroclaw Half Marathon", color: "rgba(99, 102, 241, 0.15)", image: "/images/half_marathon_wroclaw.png" },
+      { label: "Madeira Trip", color: "rgba(139, 92, 246, 0.15)", image: "/images/madeira_trip.png" },
+      { label: "Alicante Trip", color: "rgba(59, 130, 246, 0.12)", image: "/images/alicante_trip.png" },
     ],
     tagline:
       "Always curious, always learning. Whether it's a new programming language or a new hiking trail, I love exploring the unknown.",
